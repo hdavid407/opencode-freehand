@@ -1,0 +1,6 @@
+{
+  "name": "freehand-test-probe",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": { ".": "./server.js", "./server": "./server.js" }
+}

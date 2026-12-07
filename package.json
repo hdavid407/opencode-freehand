@@ -1,0 +1,26 @@
+{
+  "name": "opencode-freehand",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./server.js",
+    "./server": "./server.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "0.16.1",
+    "@opencode/plugin": "2.4.4"
+  },
+  "description": "Use FreeHand as an agent engine from the OpenCode model picker",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hdavid407/opencode-freehand.git"
+  }
+}
